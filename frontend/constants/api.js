@@ -9,7 +9,7 @@
 // export const API_URL = "http://192.168.1.3:3000/api";
 
 // Backend AWS
-export const API_URL = 'https://fitness-app-usi2z.ondigitalocean.app/api';
+export const API_URL = 'https://lgmmobileappbackendfinal-4tf3e.ondigitalocean.app/api';
 
 
 export const imageURL = { uri: 'https://raw.githubusercontent.com/madanpiske3/assets/refs/heads/main/88.png' };
